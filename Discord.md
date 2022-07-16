@@ -12,7 +12,7 @@
 
 5. Click Save and Copy your Client ID, to see your Client Secret, you must click on "Reset Secret"
 
-6. Go to command-line and enter `nano /var/www/pterodactyl/.env`, paste in the following values
+6. Go to command-line and enter `nano /var/www/pterodactyl/.env`, paste in the following values at the bottom of the file
 <br><br>`DISCORD_CLIENT_ID= Enter ClientID`<br>
 `DISCORD_CLIENT_SECRET= Enter Client Secret`<br>
 Save the file, and you're done.
